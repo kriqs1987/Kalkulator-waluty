@@ -1,0 +1,5 @@
+{
+  "name": "WalutoGen Offline",
+  "description": "Kalkulator walut offline ze stałymi kursami dla PLN, MAD i EUR.",
+  "requestFramePermissions": []
+}
